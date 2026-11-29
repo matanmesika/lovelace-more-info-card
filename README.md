@@ -1,13 +1,17 @@
 more-info-card
 ==============
 
-[![hacs_badge](https://img.shields.io/badge/HACS-Default-orange.svg)](https://github.com/custom-components/hacs)
+[![hacs_badge](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://hacs.xyz/docs/faq/custom_repositories/)
+
+A maintained fork of [thomasloven/lovelace-more-info-card](https://github.com/thomasloven/lovelace-more-info-card) by Thomas Lovén, whose repository has had no updates since 2021. This fork works with current Home Assistant releases: modern more-info controls, favourites, vacuum area selection, card sizing and per-card visibility options. See [CHANGELOG.md](CHANGELOG.md).
 
 Display the more-info dialog of any entity as a lovelace card.
 
 ![more-info-card2](https://user-images.githubusercontent.com/1299821/55866774-56ff6e00-5b81-11e9-857d-e3a6edc17020.jpg)
 
-For installation instructions [see this guide](https://github.com/thomasloven/hass-config/wiki/Lovelace-Plugins).
+## Installation
+
+HACS: open HACS, choose **Custom repositories**, add `https://github.com/matanmesika/lovelace-more-info-card` with the type **Dashboard**, then install **more-info-card**. If the original card is installed, remove it first: both register `custom:more-info-card`.
 
 ## Usage
 ```yaml
