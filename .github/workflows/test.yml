@@ -22,4 +22,4 @@ jobs:
       - run: npm run build
       - run: npm test
       - name: Verify distributed bundle is current
-        run: git diff --exit-code -- more-info-card.js
+        run: git diff --exit-code -- dist/more-info-card.js
