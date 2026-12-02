@@ -4,7 +4,7 @@ import { Window } from 'happy-dom';
 
 // Exercise the distributed bundle. HA's child elements are protocol fixtures;
 // real vacuum mapping, visual layout, and iOS still require the manual HA test.
-const bundle = await readFile(new URL(process.env.CARD_BUNDLE || '../more-info-card.js', import.meta.url), 'utf8');
+const bundle = await readFile(new URL(process.env.CARD_BUNDLE || '../dist/more-info-card.js', import.meta.url), 'utf8');
 const window = new Window({ settings: { enableJavaScriptEvaluation: true, suppressInsecureJavaScriptEnvironmentWarning: true } });
 window.console.info = () => {};
 window.loadCardHelpers = async () => ({ importMoreInfoControl() {} });
