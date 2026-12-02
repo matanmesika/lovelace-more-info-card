@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.3.1 — 2026-12-02
+
+**Changed**
+- The built card now lives in `dist/more-info-card.js`. HACS installs only that file, instead of also copying the build setup (`rollup.config.js`) next to the card. The resource URL stays the same.
+
 ## v1.3.0 — 2026-11-29
 
 First release of this fork of thomasloven/lovelace-more-info-card (v1.2.0).
