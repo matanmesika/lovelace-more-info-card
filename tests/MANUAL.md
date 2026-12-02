@@ -1,6 +1,6 @@
 # Home Assistant validation
 
-Install the branch's built `more-info-card.js` as a JavaScript module using a
+Install the branch's built `dist/more-info-card.js` as a JavaScript module using a
 unique resource URL, clear the frontend cache, and reload. Remove or disable
 any other resource URL defining `more-info-card` first, so only one copy loads.
 Keep the previous resource available to revert after testing.
