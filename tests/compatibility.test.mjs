@@ -4,7 +4,7 @@ import { Window } from 'happy-dom';
 
 // Run the exact distributed bundle, with HA protocol fixtures. These tests
 // verify data, navigation, lifecycle and DOM stability, not a live HA backend.
-const bundle = await readFile(new URL(process.env.CARD_BUNDLE || '../more-info-card.js', import.meta.url), 'utf8');
+const bundle = await readFile(new URL(process.env.CARD_BUNDLE || '../dist/more-info-card.js', import.meta.url), 'utf8');
 const window = new Window({ settings: { enableJavaScriptEvaluation: true, suppressInsecureJavaScriptEnvironmentWarning: true } });
 window.console.info = () => {};
 const { document, HTMLElement, customElements, CustomEvent } = window;
