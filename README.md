@@ -85,7 +85,7 @@ npm run build
 npm test
 ```
 
-The tests execute the distributed `more-info-card.js`, not a second copy of the
+The tests execute the distributed `dist/more-info-card.js`, not a second copy of the
 implementation. There are 12 navigation tests and 23 compatibility tests using
 simulated DOM and HA protocol fixtures. They cover registry races / errors,
 title and dimension handling, favorites metadata, child-view data, scoped
